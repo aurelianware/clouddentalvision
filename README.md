@@ -1,6 +1,6 @@
-# CHO Hawtch-Hawtcher
+# Cloud Dental Vision
 
-## The Sentinel — AI-Powered Edge Security Monitoring Platform
+## The Sentinel — Dental Practice video monitoring, clinical support and treatment prompts.
 
 ![PRIVASEE AI](public/privaseeai-brand.png)
 
